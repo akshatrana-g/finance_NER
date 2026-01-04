@@ -1,0 +1,70 @@
+# ===============================
+# Python / Virtual Environments
+# ===============================
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===============================
+# ML / Model Artifacts
+# ===============================
+artifacts/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# ===============================
+# Data & Generated Files
+# ===============================
+app.db
+*.sqlite
+*.sqlite3
+logs/
+outputs/
+
+# ===============================
+# Hugging Face / Transformers
+# ===============================
+.cache/
+hf_cache/
+wandb/
+mlruns/
+
+# ===============================
+# OS / Editor Noise
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# VS Code / IDE
+# ===============================
+.vscode/
+.idea/
+*.swp
+
+# ===============================
+# Environment / Secrets
+# ===============================
+.env
+.env.*
+secrets/
+*.key
+
+# ===============================
+# Docker
+# ===============================
+*.log
+docker-compose.override.yml
+
+# ===============================
+# Jupyter / Experiments
+# ===============================
+.ipynb_checkpoints/

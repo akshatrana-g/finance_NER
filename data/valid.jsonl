@@ -1,0 +1,5 @@
+{"id":"v1","tokens":["Revenue","2,500,000"],"tags":["B-ACCOUNT_NAME","B-ACCOUNT_VALUE"]}
+{"id":"v2","tokens":["For","the","quarter","ended","Sep","30,","2024"],"tags":["O","O","O","O","B-PERIOD","I-PERIOD","I-PERIOD"]}
+{"id":"v3","tokens":["Cost","of","Sales","1,400,000"],"tags":["B-ACCOUNT_NAME","I-ACCOUNT_NAME","I-ACCOUNT_NAME","B-ACCOUNT_VALUE"]}
+{"id":"v4","tokens":["Total","Assets","3,100,000"],"tags":["B-ACCOUNT_NAME","I-ACCOUNT_NAME","B-ACCOUNT_VALUE"]}
+{"id":"v5","tokens":["Net","Income","1,050,000"],"tags":["B-ACCOUNT_NAME","I-ACCOUNT_NAME","B-ACCOUNT_VALUE"]}
